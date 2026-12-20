@@ -60,10 +60,16 @@ housing_price_predict_project/
 ├── notebook/        # Notebooks (data cleaning, feature engineering, model training)
 ├── report/          # Detailed technical report
 ├── README.md        # Project overview (this file)
-├── LICENSE
+├── LICENSE.md
 └── .gitignore
 ```
 
 ## Notes
 
 This repository is intended to demonstrate **machine learning workflow and engineering practices**, rather than to provide a production-ready solution. Future extensions may include API deployment, additional model experimentation, or improved data validation.
+
+## License
+
+The author's original contributions are licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE.md).
+
+The license applies only to the author's original contributions. The Kaggle source dataset and third-party data contained in the `data/` directory, including processed copies, remain subject to their original terms. Previously released versions retain their applicable licenses.
